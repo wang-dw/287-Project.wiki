@@ -2,7 +2,7 @@
 
 ![](https://github.com/wang-dw/287-Project/blob/master/Media/SnakeHome.jpg)  
 
-
+[Video Demo](https://youtu.be/WnGfrH2Zboc)
 
 ### Project Report  
 **Objective:**  
