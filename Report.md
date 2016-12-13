@@ -89,5 +89,7 @@ Snake()
 
 **Conclusion:**  
 	Overall this project is very difficult and time consuming due to low level language of Verilog. We have a base understanding of how Verilog functions however we don’t have enough information to implement any advanced functions that Verilog can offer.  
+
+**Sources:**  
 http://www.instructables.com/id/Snake-on-an-FPGA-Verilog/  
 http://fpga4fun.com/PongGame.html  
