@@ -26,27 +26,38 @@ Since we finally got the collision to work, we figured it would be appropriate t
 Finally, since we got the essentials for a snake game, we decided to not make our snake as lengthy as the original snake game, where you keep going until the snake fill up the whole screen. Therefore, we made it so that you will win the game if you ate the food 16 times. 
    
 **Code Description:**  
+
+![](https://github.com/wang-dw/287-Project/blob/master/Media/UpdatePage1.PNG)  
 updateCLK()  
 * Sends a delayed pulse to update the snake’s movement.
 * Each time the clock ticks 2.5 million times it updates. 
  
+![](https://github.com/wang-dw/287-Project/blob/master/Media/ReducePage1.PNG)  
 clk_reduce()  
 * Clock reduces the original 50 MHz clock to 25 MHz so it can display VGA. 
  
+![](https://github.com/wang-dw/287-Project/blob/master/Media/KBInputPage1.PNG)  
 kbInput()  
 * Takes data from a PS/2 keyboard and allows movement input from it.  
 * It uses hexadecimals values to read W, A, S, D as movement inputs. 
  
+![](https://github.com/wang-dw/287-Project/blob/master/Media/VGAPage1.PNG)
+![](https://github.com/wang-dw/287-Project/blob/master/Media/VGAPage2.PNG)  
 VGA_generator()  
 * It has a horizontal and vertical front and back porch and sets the display area within that region.  
 * It counts each pixel separately according to each tick and syncs the horizontals with counter of x and the verticals with counter of y.  
 
+![](https://github.com/wang-dw/287-Project/blob/master/Media/MainPage1.PNG)
+![](https://github.com/wang-dw/287-Project/blob/master/Media/MainPage2.PNG)  
 Snake()  
 * Main module.  
 * Brings all other modules together.  
 * Assigns snake head and food to its corresponding values.  
 * Created initial values for food, snake head and snake body positions.  
     * We hardcoded each body segment of the snake.  
+![](https://github.com/wang-dw/287-Project/blob/master/Media/MainPage3.PNG)
+![](https://github.com/wang-dw/287-Project/blob/master/Media/MainPage4.PNG)
+![](https://github.com/wang-dw/287-Project/blob/master/Media/MainPage5.PNG)  
 * 1st always block:  
     * Uses VGA clock.  
     * If reset is zero, we randomize the food to a different position. We set all the body segments to zero, along with win_game, game_over and foodCount.  
@@ -56,6 +67,7 @@ Snake()
         * If snake head collides with any snake bodies or with the border, then game over.  
         * Adds one body each time the food counts increases by one.  
         * If food count is over 15, then you win the game.  
+![](https://github.com/wang-dw/287-Project/blob/master/Media/MainPage6.PNG)  
 * 2nd always block:  
     * Uses the updated pulse  
     * If reset is zero, initial position for snake is in the center of screen. 
@@ -68,6 +80,7 @@ Snake()
     * Uses VGA clock.  
     * Assigns the border value.  
     * Assigns colors to objects.   
+![](https://github.com/wang-dw/287-Project/blob/master/Media/MainPage7.PNG)  
 * 4th always block:  
     * Initializes red, green and blue VGA colors  
 
